@@ -26,4 +26,4 @@ Built SagarBot, an AI-powered Shopify customer support chatbot using HTML/CSS/JS
 
 
 
-Made with ❤️ by Sagar SagarBot
+
